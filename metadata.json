@@ -1,0 +1,7 @@
+{
+  "name": "Kejahub Admin Dashboard",
+  "description": "A comprehensive real estate administration platform for managing Kenyan properties, landlords, scouts, and M-Pesa transactions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
